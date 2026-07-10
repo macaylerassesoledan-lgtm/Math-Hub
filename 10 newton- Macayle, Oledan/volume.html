@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Hub - Volume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">🧮 Math Hub</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="diameter.html">Diameter</a></li>
+                <li><a href="area.html">Area</a></li>
+                <li><a href="volume.html" class="active">Volume</a></li>
+                <li><a href="perimeter.html">Perimeter</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Volume Calculators</h2>
+        <div class="grid">
+            <div class="card">
+                <h2>Cube Volume</h2>
+                <div class="formula-box">V = s³</div>
+                <div class="input-group"><label>Side Segment:</label><input type="number" id="cubeSide"></div>
+                <button class="calc-btn" onclick="getCubeVol()">Solve</button>
+                <div class="result-box" id="cubeRes">Volume Result: -</div>
+            </div>
+            <div class="card">
+                <h2>Cylinder Volume</h2>
+                <div class="formula-box">V = π × r² × h</div>
+                <div class="input-group"><label>Base Radius:</label><input type="number" id="cylRad"></div>
+                <div class="input-group"><label>Total Height:</label><input type="number" id="cylHeight"></div>
+                <button class="calc-btn" onclick="getCylinderVol()">Solve</button>
+                <div class="result-box" id="cylRes">Volume Result: -</div>
+            </div>
+            <div class="card">
+                <h2>Cone Volume</h2>
+                <div class="formula-box">V = 1/3 × π × r² × h</div>
+                <div class="input-group"><label>Base Radius:</label><input type="number" id="coneRad"></div>
+                <div class="input-group"><label>Vertical Height:</label><input type="number" id="coneHeight"></div>
+                <button class="calc-btn" onclick="getConeVol()">Solve</button>
+                <div class="result-box" id="coneRes">Volume Result: -</div>
+            </div>
+            <div class="card">
+                <h2>Sphere Volume</h2>
+                <div class="formula-box">V = 4/3 × π × r³</div>
+                <div class="input-group"><label>Radius:</label><input type="number" id="sphereRad"></div>
+                <button class="calc-btn" onclick="getSphereVol()">Solve</button>
+                <div class="result-box" id="sphereRes">Volume Result: -</div>
+            </div>
+            <div class="card">
+                <h2>Rectangular Prism Volume</h2>
+                <div class="formula-box">V = l × w × h</div>
+                <div class="input-group"><label>Prism Length:</label><input type="number" id="prismL"></div>
+                <div class="input-group"><label>Prism Width:</label><input type="number" id="prismW"></div>
+                <div class="input-group"><label>Prism Height:</label><input type="number" id="prismH"></div>
+                <button class="calc-btn" onclick="getRectPrismVol()">Solve</button>
+                <div class="result-box" id="prismRes">Volume Result: -</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
